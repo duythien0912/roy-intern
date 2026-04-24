@@ -1,0 +1,1 @@
+from roy_intern.normalization.profile import normalize_business_profile

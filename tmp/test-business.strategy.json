@@ -1,0 +1,30 @@
+{
+  "hero_angle": "Trusted local business website for Test Business",
+  "value_proposition": "Grounded starter site for Test Business",
+  "cta_copy": "Contact us",
+  "top_trust_signals": [],
+  "section_order": [
+    "hero",
+    "about",
+    "contact"
+  ],
+  "content_blocks": {
+    "about": {
+      "title": "About Test Business",
+      "body": "Test Business is presented using verified business details available in current profile."
+    },
+    "contact": {
+      "title": "Contact",
+      "phone": null,
+      "website": null,
+      "address": null
+    },
+    "services": {
+      "title": "Services",
+      "items": []
+    }
+  },
+  "seo_framing": {
+    "title": "Test Business | Local business"
+  }
+}

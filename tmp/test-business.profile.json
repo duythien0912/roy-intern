@@ -1,0 +1,70 @@
+{
+  "identity": {
+    "name": "Test Business",
+    "category": "Local business",
+    "tagline_candidates": []
+  },
+  "location": {
+    "address": null,
+    "coordinates": null
+  },
+  "contact": {
+    "phone": null,
+    "website": null
+  },
+  "hours": {},
+  "reviews": {
+    "aggregate_rating": null,
+    "total_review_count": null,
+    "representative_quote_candidates": [],
+    "positive_themes": [],
+    "negative_themes": [],
+    "repeated_keywords": [],
+    "confidence": 0.0,
+    "provenance": {}
+  },
+  "offerings": [],
+  "assets": [],
+  "brand": {
+    "tone_clues": []
+  },
+  "seo": {
+    "city": null,
+    "category": "Local business"
+  },
+  "provenance": {
+    "place_seed": {
+      "normalized_url": "https://www.google.com/maps/place/Test+Business",
+      "provider_place_identifier": null,
+      "business_name": "Test Business",
+      "category": "Local business",
+      "address": null,
+      "coordinates": null,
+      "phone": null,
+      "hours": {},
+      "rating": null,
+      "review_count": null,
+      "website_url": null,
+      "initial_confidence_score": 0.6,
+      "source_metadata": {
+        "provider": "google_maps_stub"
+      }
+    },
+    "extracted_payloads": {
+      "website_profile": {},
+      "reviews": {
+        "aggregate_rating": null,
+        "total_review_count": null,
+        "representative_quote_candidates": [],
+        "positive_themes": [],
+        "negative_themes": [],
+        "repeated_keywords": [],
+        "confidence": 0.0,
+        "provenance": {}
+      },
+      "offerings": [],
+      "images": []
+    }
+  },
+  "completeness_score": 0.3333333333333333
+}

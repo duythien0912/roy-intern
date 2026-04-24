@@ -1,0 +1,3 @@
+name: validate
+purpose: Validate grounded claims and consistency before writeout.
+status: scaffold-placeholder

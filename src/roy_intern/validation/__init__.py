@@ -1,0 +1,1 @@
+from roy_intern.validation.site_validator import validate_generated_site

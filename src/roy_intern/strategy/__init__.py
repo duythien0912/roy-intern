@@ -1,0 +1,1 @@
+from roy_intern.strategy.generator import generate_site_strategy

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "issues": [],
+  "unsupported_claims": [],
+  "consistency_report": {
+    "section_order": [
+      "hero",
+      "about",
+      "contact"
+    ]
+  },
+  "recommended_fixes": []
+}
